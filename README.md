@@ -10,7 +10,7 @@ A cloud-based data quality and governance project built on **Oracle Cloud Infras
 - Delivers **business insights** connecting data quality directly to financial impact — including a "revenue at risk" analysis
 
 ## Tech Stack
-- Oracle Cloud Infrastructure (OCI) — Autonomous AI Database (Always Free tier)
+- Oracle Cloud Infrastructure (OCI) — Autonomous AI Database
 - SQL (joins, CTEs, window functions, aggregate queries, CASE logic)
 
 ## Key Insights Delivered
@@ -26,8 +26,3 @@ A cloud-based data quality and governance project built on **Oracle Cloud Infras
 This project bridges 6 years of master data management experience (SAP S/4HANA, Salesforce, ISO 8000 Master Data Quality Manager certification) with hands-on cloud data engineering skills, as part of a career transition toward Cloud Data Engineering.
 
 **Certifications:** Oracle Cloud Infrastructure Foundations Associate (1Z0-1085) | Microsoft Power BI Data Analyst Associate (PL-300)
-
-## Next Steps
-- Visualize `data_quality_summary` and business insights in a dashboard
-- Rebuild this project on Microsoft Fabric for a cross-platform comparison
-- Pursue Microsoft DP-900 (Azure Data Fundamentals) certification
